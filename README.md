@@ -86,6 +86,7 @@
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0392-is-subsequence) |
+| [0876-middle-of-the-linked-list](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -102,4 +103,8 @@
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0494-target-sum) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
