@@ -56,6 +56,7 @@
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
 | [0072-edit-distance](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0392-is-subsequence](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0392-is-subsequence) |
@@ -124,6 +125,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
 ## Recursion
@@ -139,4 +141,8 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0142-linked-list-cycle-ii) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
