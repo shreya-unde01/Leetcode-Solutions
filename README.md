@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0046-permutations](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0051-n-queens) |
+| [0066-plus-one](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -53,6 +54,7 @@
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 ## Memoization
 |  |
