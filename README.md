@@ -9,6 +9,7 @@
 | [0051-n-queens](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0079-word-search) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0300-longest-increasing-subsequence](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
@@ -20,6 +21,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0072-edit-distance) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0322-coin-change) |
