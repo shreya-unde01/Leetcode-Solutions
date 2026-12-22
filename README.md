@@ -16,6 +16,7 @@
 | [0322-coin-change](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0494-target-sum) |
 | [0746-min-cost-climbing-stairs](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
+| [1480-running-sum-of-1d-array](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -153,4 +154,8 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
