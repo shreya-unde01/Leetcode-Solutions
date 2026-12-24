@@ -69,6 +69,7 @@
 | [0020-valid-parentheses](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
 | [0072-edit-distance](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0079-word-search) |
+| [0125-valid-palindrome](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0125-valid-palindrome) |
 | [0392-is-subsequence](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0583-delete-operation-for-two-strings) |
 ## Binary Search
@@ -100,6 +101,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0143-reorder-list) |
