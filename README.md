@@ -70,6 +70,7 @@
 | [0072-edit-distance](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0125-valid-palindrome) |
+| [0345-reverse-vowels-of-a-string](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0583-delete-operation-for-two-strings) |
 ## Binary Search
@@ -106,6 +107,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
+| [0345-reverse-vowels-of-a-string](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [0876-middle-of-the-linked-list](https://github.com/shreya-unde01/Leetcode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Depth-First Search
